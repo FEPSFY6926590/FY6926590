@@ -206,7 +206,6 @@
 
         <p id="Analysis_InText">
 
-            <h4>The Known Variables</h4>
 
             The observable universe is what us humans can see using technology shaped by the laws of 
             physics in the shape of segmented primary mirror arrays, astronomical interferometers, 
@@ -235,7 +234,6 @@
             probability of extraterrestrial intelligence? Below shows what each term means.
 
 
-        <h5>N: The number of civilizations in the Milky Way galaxy whose electromagnetic emissions are detectable.</h5>
 
             The Drake equation provides a structured way to estimate how probable extraterrestrial 
             civilizations are, and even if scientists are able to close in on a concrete numerical value for 
@@ -434,37 +432,28 @@
 
         <script>
 
-            // Function to calculate and display word count for a specified section
+            Function to calculate and display word count for a specified section
 
-            // function displayWordCount(sectionId) {
+            function displayWordCount(sectionId) {
 
-            //     // Get the text content from the specified section
+                // Get the text content from the specified section
 
-            //     const text = document.getElementById(sectionId).textContent;
+                const text = document.getElementById(sectionId).textContent;
 
-            //     // Split text into words based on spaces and filter out any empty strings
+                // Split text into words based on spaces and filter out any empty strings
 
-            //     const wordArray = text.trim().split(/\s+/);
+                const wordArray = text.trim().split(/\s+/);
 
-            //     // Count the words
+                // Count the words
 
-            //     const wordCount = wordArray.length;
+                const wordCount = wordArray.length;
 
-            //     // Return the word count for summing purposes
+                // Return the word count for summing purposes
 
-            //     return wordCount;
+                return wordCount;
 
-            // }
+            }
 
-            function getWordCount(sectionId) {
-  const element = document.getElementById(sectionId);
-  if (!element) return 0;
-
-  const text = element.textContent.trim();
-  if (text === "") return 0;
-
-  return text.split(/\s+/).length;
-}
 
 
 
