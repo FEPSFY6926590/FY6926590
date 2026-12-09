@@ -202,10 +202,10 @@
 
         <h3 id="Analysis and discussion">Analysis and discussion</h3>
 
-        <p id="Analysis_InText">
+        
 
             <h4>The Known Variables</h4>
-
+<p id="Analysis_InText">
             The observable universe is what us humans can see using technology shaped by the laws of 
             physics in the shape of segmented primary mirror arrays, astronomical interferometers, 
             spectrographs, and many others. The fundamental idea of there being at least 2 trillion 
@@ -230,11 +230,14 @@
             This equation wasn’t formulated by Frank Drake to give a numerical answer as not even a 
             single term has a concrete numerical value, but to allow scientists and astronomers to break 
             a large discussion into many smaller discussions. So, what does this equation mean for the 
-            probability of extraterrestrial intelligence? Below shows what each term means.
+            probability of extraterrestrial intelligence? Below shows what each term means.</p>
 
 
         <h5>N: The number of civilizations in the Milky Way galaxy whose electromagnetic emissions are detectable.</h5>
+        
+        <img src="Figure1.PNG" alt="Drake Equation" width="565" height="279">
 
+<p id="Analysis2_InText">
             The Drake equation provides a structured way to estimate how probable extraterrestrial 
             civilizations are, and even if scientists are able to close in on a concrete numerical value for 
             N, why haven’t we found no evidence of them, which is the famous question known as the 
@@ -463,10 +466,11 @@
 
                 const IntroductionCount = displayWordCount("Introduction_InText");
                 const AnalysisCount = displayWordCount("Analysis_InText");
+                 const Analysis2Count = displayWordCount("Analysis2_InText");
 
                 // Calculate the sum of all selected sections
 
-                const totalWordCount = IntroductionCount + AnalysisCount;
+                const totalWordCount = IntroductionCount + AnalysisCount + Analysis2Count ;
 
                 // Display the total word count
 
